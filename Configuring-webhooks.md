@@ -1,4 +1,4 @@
-To ensure that you get up to date statistics in Preside, you should setup webooks in Mailjet to report back and update emails. To do so, navigate to [https://app.mailjet.com/account/triggers](https://app.mailjet.com/account/triggers) and enter the following URL for all of the events **except for the 'open' event** (Preside has built in open tracking):
+To ensure that you get up to date statistics in Preside, you should setup webooks in Mailjet to report back. To do so, navigate to [https://app.mailjet.com/account/triggers](https://app.mailjet.com/account/triggers) and enter the following URL for all of the events **except for the 'open' event** (Preside has built in open tracking):
 
 ```
 https://{your.domain.com}/mailjet/hooks/
