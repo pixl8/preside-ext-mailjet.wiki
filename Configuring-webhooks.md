@@ -4,4 +4,4 @@ To ensure that you get up to date statistics in Preside, you should setup webook
 https://{your.domain.com}/mailjet/hooks/
 ```
 
-That's it :). You can verify that this is working because you should see in the Email Center logs that you get delivery notifications _before_ open notifications, etc. You can also test by sending to non-existent email addresses.
+That's it :). You can verify that this is working by checking Email Centre logs in Preside. You should see that you get delivery notifications _before_ open notifications, etc. You can also test by sending to non-existent email addresses and seeing failure notifications come through in the logs in Preside.
